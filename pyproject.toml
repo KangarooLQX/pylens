@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pylens-ast"
+version = "1.0.0"
+description = "PyLens: 基于 Python AST 的开源项目代码质量静态分析与可视化工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "李琪瑄", email = "lqx2730873840@mail.dlut.edu.cn" }]
+keywords = ["ast", "static-analysis", "code-quality", "open-source"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+pylens = "pylens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pylens*"]
