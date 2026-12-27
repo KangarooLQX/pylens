@@ -1,0 +1,35 @@
+{
+  "files": 407,
+  "lines": 239352,
+  "code_lines": 186508,
+  "comment_lines": 14245,
+  "blank_lines": 38599,
+  "functions": 10944,
+  "classes": 1525,
+  "findings": 1524,
+  "by_severity": {
+    "info": 849,
+    "warning": 675,
+    "error": 0
+  },
+  "by_rule": {
+    "P001": 317,
+    "P002": 38,
+    "P003": 12,
+    "P004": 106,
+    "P006": 31,
+    "P007": 31,
+    "P008": 774,
+    "P009": 172,
+    "P010": 37,
+    "P011": 6
+  },
+  "average_complexity": 2.039,
+  "max_complexity": 171,
+  "docstring_coverage": 0.1729,
+  "duration_seconds": 15.6581,
+  "project": "NumPy",
+  "root": "site-packages/NumPy",
+  "tool_version": "1.0.0",
+  "wall_seconds": 15.676
+}

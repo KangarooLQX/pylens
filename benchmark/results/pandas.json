@@ -1,0 +1,34 @@
+{
+  "files": 1421,
+  "lines": 634558,
+  "code_lines": 497448,
+  "comment_lines": 35173,
+  "blank_lines": 101937,
+  "functions": 28265,
+  "classes": 1772,
+  "findings": 1376,
+  "by_severity": {
+    "info": 225,
+    "warning": 1151,
+    "error": 0
+  },
+  "by_rule": {
+    "P001": 666,
+    "P002": 213,
+    "P003": 22,
+    "P004": 238,
+    "P006": 1,
+    "P007": 1,
+    "P008": 6,
+    "P009": 223,
+    "P010": 6
+  },
+  "average_complexity": 1.962,
+  "max_complexity": 66,
+  "docstring_coverage": 0.1367,
+  "duration_seconds": 44.8431,
+  "project": "pandas",
+  "root": "site-packages/pandas",
+  "tool_version": "1.0.0",
+  "wall_seconds": 44.95
+}

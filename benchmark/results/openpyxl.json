@@ -1,0 +1,35 @@
+{
+  "files": 190,
+  "lines": 29137,
+  "code_lines": 22892,
+  "comment_lines": 451,
+  "blank_lines": 5794,
+  "functions": 1339,
+  "classes": 583,
+  "findings": 302,
+  "by_severity": {
+    "info": 276,
+    "warning": 26,
+    "error": 0
+  },
+  "by_rule": {
+    "P001": 3,
+    "P002": 83,
+    "P003": 2,
+    "P004": 4,
+    "P005": 1,
+    "P006": 3,
+    "P007": 5,
+    "P008": 192,
+    "P009": 8,
+    "P010": 1
+  },
+  "average_complexity": 2.046,
+  "max_complexity": 18,
+  "docstring_coverage": 0.2689,
+  "duration_seconds": 2.0358,
+  "project": "openpyxl",
+  "root": "site-packages/openpyxl",
+  "tool_version": "1.0.0",
+  "wall_seconds": 2.04
+}

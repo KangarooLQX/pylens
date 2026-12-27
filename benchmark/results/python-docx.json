@@ -1,0 +1,27 @@
+{
+  "files": 95,
+  "lines": 16081,
+  "code_lines": 12391,
+  "comment_lines": 288,
+  "blank_lines": 3402,
+  "functions": 1319,
+  "classes": 295,
+  "findings": 10,
+  "by_severity": {
+    "info": 0,
+    "warning": 10,
+    "error": 0
+  },
+  "by_rule": {
+    "P006": 1,
+    "P009": 9
+  },
+  "average_complexity": 1.491,
+  "max_complexity": 7,
+  "docstring_coverage": 0.6308,
+  "duration_seconds": 1.0627,
+  "project": "python-docx",
+  "root": "site-packages/python-docx",
+  "tool_version": "1.0.0",
+  "wall_seconds": 1.069
+}

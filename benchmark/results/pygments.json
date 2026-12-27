@@ -1,0 +1,31 @@
+{
+  "files": 343,
+  "lines": 128213,
+  "code_lines": 112737,
+  "comment_lines": 5684,
+  "blank_lines": 9792,
+  "functions": 937,
+  "classes": 761,
+  "findings": 253,
+  "by_severity": {
+    "info": 192,
+    "warning": 61,
+    "error": 0
+  },
+  "by_rule": {
+    "P001": 14,
+    "P002": 3,
+    "P003": 6,
+    "P004": 16,
+    "P008": 189,
+    "P009": 25
+  },
+  "average_complexity": 3.615,
+  "max_complexity": 98,
+  "docstring_coverage": 0.2028,
+  "duration_seconds": 5.2673,
+  "project": "Pygments",
+  "root": "site-packages/Pygments",
+  "tool_version": "1.0.0",
+  "wall_seconds": 5.293
+}

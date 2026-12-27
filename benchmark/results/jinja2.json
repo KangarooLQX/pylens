@@ -1,0 +1,30 @@
+{
+  "files": 25,
+  "lines": 14425,
+  "code_lines": 11094,
+  "comment_lines": 598,
+  "blank_lines": 2733,
+  "functions": 775,
+  "classes": 160,
+  "findings": 59,
+  "by_severity": {
+    "info": 40,
+    "warning": 19,
+    "error": 0
+  },
+  "by_rule": {
+    "P001": 9,
+    "P002": 3,
+    "P003": 2,
+    "P004": 8,
+    "P008": 37
+  },
+  "average_complexity": 2.719,
+  "max_complexity": 43,
+  "docstring_coverage": 0.4348,
+  "duration_seconds": 0.8168,
+  "project": "Jinja2",
+  "root": "site-packages/Jinja2",
+  "tool_version": "1.0.0",
+  "wall_seconds": 0.823
+}
